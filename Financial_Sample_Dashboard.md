@@ -31,7 +31,7 @@ The project demonstrates data transformation, DAX calculations, data modeling, a
 
 ## Dataset
 
-**Dataset:** Microsoft Financial Sample
+**Dataset:** Financial Sample
 
 The dataset includes business transaction data such as:
 
@@ -138,19 +138,6 @@ The report includes:
 - Slicers for Interactive Filtering
 
 ---
-
-## Dashboard Preview
-
-> *(Add a screenshot of your Power BI dashboard here.)*
-
-Example:
-
-```
-Dashboard.png
-```
-
----
-
 ## Key Business Insights
 
 The dashboard helps identify:
